@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-pharmacy}
+      MYSQL_USER: ${DB_USER:-pharmacy_app}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-pharmacy_local}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-pharmacy_root_local}
+    ports:
+      - "127.0.0.1:${DB_PORT:-3306}:3306"
+    volumes:
+      - pharmacy-data:/var/lib/mysql
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./sql/demo.sql:/docker-entrypoint-initdb.d/02-demo.sql:ro
+
+volumes:
+  pharmacy-data:
