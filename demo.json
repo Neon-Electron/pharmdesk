@@ -1,0 +1,604 @@
+{
+  "/api/dashboard": {
+    "today": "2026-12-03",
+    "inventory": [
+      {
+        "id": 3,
+        "sku": "MED-003",
+        "name": "Amoxicillin",
+        "strength": "500 mg",
+        "category": "Antibiotic",
+        "price": "125.00",
+        "reorder_level": 15,
+        "stock": "72",
+        "next_expiry": "2026-12-22"
+      },
+      {
+        "id": 2,
+        "sku": "MED-002",
+        "name": "Cetirizine",
+        "strength": "10 mg",
+        "category": "Allergy",
+        "price": "42.00",
+        "reorder_level": 12,
+        "stock": "8",
+        "next_expiry": "2027-03-05"
+      },
+      {
+        "id": 8,
+        "sku": "MED-008",
+        "name": "Ibuprofen",
+        "strength": "400 mg",
+        "category": "Pain relief",
+        "price": "56.00",
+        "reorder_level": 15,
+        "stock": "62",
+        "next_expiry": "2027-04-27"
+      },
+      {
+        "id": 4,
+        "sku": "MED-004",
+        "name": "Omeprazole",
+        "strength": "20 mg",
+        "category": "Digestive care",
+        "price": "89.00",
+        "reorder_level": 10,
+        "stock": "36",
+        "next_expiry": "2027-04-07"
+      },
+      {
+        "id": 7,
+        "sku": "MED-007",
+        "name": "Oral Rehydration Salts",
+        "strength": "21.8 g",
+        "category": "Digestive care",
+        "price": "25.00",
+        "reorder_level": 10,
+        "stock": "43",
+        "next_expiry": "2027-05-12"
+      },
+      {
+        "id": 1,
+        "sku": "MED-001",
+        "name": "Paracetamol",
+        "strength": "500 mg",
+        "category": "Pain relief",
+        "price": "35.00",
+        "reorder_level": 20,
+        "stock": "148",
+        "next_expiry": "2027-06-01"
+      },
+      {
+        "id": 6,
+        "sku": "MED-006",
+        "name": "Saline Nasal Spray",
+        "strength": "30 mL",
+        "category": "Respiratory care",
+        "price": "145.00",
+        "reorder_level": 10,
+        "stock": "0",
+        "next_expiry": null
+      },
+      {
+        "id": 5,
+        "sku": "MED-005",
+        "name": "Vitamin C",
+        "strength": "500 mg",
+        "category": "Supplements",
+        "price": "110.00",
+        "reorder_level": 12,
+        "stock": "58",
+        "next_expiry": "2026-12-25"
+      }
+    ],
+    "alerts": [
+      {
+        "id": 3,
+        "medicine_id": 3,
+        "name": "Amoxicillin",
+        "strength": "500 mg",
+        "lot": "AMX-A01",
+        "quantity": 72,
+        "expires_on": "2026-12-22"
+      },
+      {
+        "id": 5,
+        "medicine_id": 5,
+        "name": "Vitamin C",
+        "strength": "500 mg",
+        "lot": "VTC-B01",
+        "quantity": 58,
+        "expires_on": "2026-12-25"
+      }
+    ],
+    "sales": [
+      {
+        "id": 8,
+        "customer": "Walk-in customer",
+        "payment": "Cash",
+        "sold_at": "2026-12-03T00:00:00",
+        "units": "10",
+        "total": "458.00"
+      },
+      {
+        "id": 7,
+        "customer": "Walk-in customer",
+        "payment": "UPI",
+        "sold_at": "2026-12-03T00:00:00",
+        "units": "11",
+        "total": "794.00"
+      },
+      {
+        "id": 6,
+        "customer": "Walk-in customer",
+        "payment": "Card",
+        "sold_at": "2026-12-02T12:25:00",
+        "units": "7",
+        "total": "770.00"
+      },
+      {
+        "id": 5,
+        "customer": "Walk-in customer",
+        "payment": "Cash",
+        "sold_at": "2026-12-01T15:30:00",
+        "units": "6",
+        "total": "336.00"
+      },
+      {
+        "id": 4,
+        "customer": "Walk-in customer",
+        "payment": "UPI",
+        "sold_at": "2026-11-30T14:20:00",
+        "units": "8",
+        "total": "640.00"
+      },
+      {
+        "id": 3,
+        "customer": "Walk-in customer",
+        "payment": "Card",
+        "sold_at": "2026-11-29T10:30:00",
+        "units": "3",
+        "total": "267.00"
+      },
+      {
+        "id": 2,
+        "customer": "Walk-in customer",
+        "payment": "Cash",
+        "sold_at": "2026-11-28T12:15:00",
+        "units": "4",
+        "total": "440.00"
+      },
+      {
+        "id": 1,
+        "customer": "Walk-in customer",
+        "payment": "UPI",
+        "sold_at": "2026-11-27T11:45:00",
+        "units": "6",
+        "total": "224.00"
+      }
+    ],
+    "daily": [
+      {
+        "day": "2026-11-27",
+        "transactions": 1,
+        "total": "224.00"
+      },
+      {
+        "day": "2026-11-28",
+        "transactions": 1,
+        "total": "440.00"
+      },
+      {
+        "day": "2026-11-29",
+        "transactions": 1,
+        "total": "267.00"
+      },
+      {
+        "day": "2026-11-30",
+        "transactions": 1,
+        "total": "640.00"
+      },
+      {
+        "day": "2026-12-01",
+        "transactions": 1,
+        "total": "336.00"
+      },
+      {
+        "day": "2026-12-02",
+        "transactions": 1,
+        "total": "770.00"
+      },
+      {
+        "day": "2026-12-03",
+        "transactions": 2,
+        "total": "1252.00"
+      }
+    ],
+    "suppliers": [
+      {
+        "id": 3,
+        "name": "Aster Pharma Wholesale",
+        "contact": "Neha Rao",
+        "email": "orders@aster.example",
+        "phone": "+91 90000 01003",
+        "medicines": 2
+      },
+      {
+        "id": 2,
+        "name": "Cura Health Supply",
+        "contact": "Aman Shah",
+        "email": "orders@cura.example",
+        "phone": "+91 90000 01002",
+        "medicines": 3
+      },
+      {
+        "id": 1,
+        "name": "Medline Distributors",
+        "contact": "Riya Mehta",
+        "email": "orders@medline.example",
+        "phone": "+91 90000 01001",
+        "medicines": 3
+      }
+    ]
+  },
+  "/api/medicines/3": {
+    "medicine": {
+      "id": 3,
+      "sku": "MED-003",
+      "name": "Amoxicillin",
+      "strength": "500 mg",
+      "category": "Antibiotic",
+      "price": "125.00",
+      "reorder_level": 15,
+      "stock": "72",
+      "next_expiry": "2026-12-22"
+    },
+    "batches": [
+      {
+        "id": 3,
+        "medicine_id": 3,
+        "supplier_id": 1,
+        "lot": "AMX-A01",
+        "expires_on": "2026-12-22",
+        "quantity": 72,
+        "supplier": "Medline Distributors"
+      }
+    ]
+  },
+  "/api/medicines/2": {
+    "medicine": {
+      "id": 2,
+      "sku": "MED-002",
+      "name": "Cetirizine",
+      "strength": "10 mg",
+      "category": "Allergy",
+      "price": "42.00",
+      "reorder_level": 12,
+      "stock": "8",
+      "next_expiry": "2027-03-05"
+    },
+    "batches": [
+      {
+        "id": 2,
+        "medicine_id": 2,
+        "supplier_id": 2,
+        "lot": "CTZ-B01",
+        "expires_on": "2027-03-05",
+        "quantity": 8,
+        "supplier": "Cura Health Supply"
+      }
+    ]
+  },
+  "/api/medicines/8": {
+    "medicine": {
+      "id": 8,
+      "sku": "MED-008",
+      "name": "Ibuprofen",
+      "strength": "400 mg",
+      "category": "Pain relief",
+      "price": "56.00",
+      "reorder_level": 15,
+      "stock": "62",
+      "next_expiry": "2027-04-27"
+    },
+    "batches": [
+      {
+        "id": 8,
+        "medicine_id": 8,
+        "supplier_id": 2,
+        "lot": "IBU-B01",
+        "expires_on": "2027-04-27",
+        "quantity": 62,
+        "supplier": "Cura Health Supply"
+      }
+    ]
+  },
+  "/api/medicines/4": {
+    "medicine": {
+      "id": 4,
+      "sku": "MED-004",
+      "name": "Omeprazole",
+      "strength": "20 mg",
+      "category": "Digestive care",
+      "price": "89.00",
+      "reorder_level": 10,
+      "stock": "36",
+      "next_expiry": "2027-04-07"
+    },
+    "batches": [
+      {
+        "id": 4,
+        "medicine_id": 4,
+        "supplier_id": 3,
+        "lot": "OMP-C01",
+        "expires_on": "2027-04-07",
+        "quantity": 36,
+        "supplier": "Aster Pharma Wholesale"
+      }
+    ]
+  },
+  "/api/medicines/7": {
+    "medicine": {
+      "id": 7,
+      "sku": "MED-007",
+      "name": "Oral Rehydration Salts",
+      "strength": "21.8 g",
+      "category": "Digestive care",
+      "price": "25.00",
+      "reorder_level": 10,
+      "stock": "43",
+      "next_expiry": "2027-05-12"
+    },
+    "batches": [
+      {
+        "id": 7,
+        "medicine_id": 7,
+        "supplier_id": 1,
+        "lot": "ORS-A01",
+        "expires_on": "2027-05-12",
+        "quantity": 43,
+        "supplier": "Medline Distributors"
+      }
+    ]
+  },
+  "/api/medicines/1": {
+    "medicine": {
+      "id": 1,
+      "sku": "MED-001",
+      "name": "Paracetamol",
+      "strength": "500 mg",
+      "category": "Pain relief",
+      "price": "35.00",
+      "reorder_level": 20,
+      "stock": "148",
+      "next_expiry": "2027-06-01"
+    },
+    "batches": [
+      {
+        "id": 1,
+        "medicine_id": 1,
+        "supplier_id": 1,
+        "lot": "PCM-A01",
+        "expires_on": "2027-06-01",
+        "quantity": 148,
+        "supplier": "Medline Distributors"
+      }
+    ]
+  },
+  "/api/medicines/6": {
+    "medicine": {
+      "id": 6,
+      "sku": "MED-006",
+      "name": "Saline Nasal Spray",
+      "strength": "30 mL",
+      "category": "Respiratory care",
+      "price": "145.00",
+      "reorder_level": 10,
+      "stock": "0",
+      "next_expiry": null
+    },
+    "batches": [
+      {
+        "id": 6,
+        "medicine_id": 6,
+        "supplier_id": 3,
+        "lot": "SNS-C01",
+        "expires_on": "2027-02-09",
+        "quantity": 0,
+        "supplier": "Aster Pharma Wholesale"
+      }
+    ]
+  },
+  "/api/medicines/5": {
+    "medicine": {
+      "id": 5,
+      "sku": "MED-005",
+      "name": "Vitamin C",
+      "strength": "500 mg",
+      "category": "Supplements",
+      "price": "110.00",
+      "reorder_level": 12,
+      "stock": "58",
+      "next_expiry": "2026-12-25"
+    },
+    "batches": [
+      {
+        "id": 5,
+        "medicine_id": 5,
+        "supplier_id": 2,
+        "lot": "VTC-B01",
+        "expires_on": "2026-12-25",
+        "quantity": 58,
+        "supplier": "Cura Health Supply"
+      }
+    ]
+  },
+  "/api/sales/8": {
+    "sale": {
+      "id": 8,
+      "customer": "Walk-in customer",
+      "payment": "Cash",
+      "sold_at": "2026-12-03T00:00:00",
+      "units": "10",
+      "total": "458.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Omeprazole 20 mg",
+        "lot": "OMP-C01",
+        "quantity": 2,
+        "unit_price": "89.00"
+      },
+      {
+        "medicine_label": "Paracetamol 500 mg",
+        "lot": "PCM-A01",
+        "quantity": 8,
+        "unit_price": "35.00"
+      }
+    ]
+  },
+  "/api/sales/7": {
+    "sale": {
+      "id": 7,
+      "customer": "Walk-in customer",
+      "payment": "UPI",
+      "sold_at": "2026-12-03T00:00:00",
+      "units": "11",
+      "total": "794.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Amoxicillin 500 mg",
+        "lot": "AMX-A01",
+        "quantity": 4,
+        "unit_price": "125.00"
+      },
+      {
+        "medicine_label": "Cetirizine 10 mg",
+        "lot": "CTZ-B01",
+        "quantity": 7,
+        "unit_price": "42.00"
+      }
+    ]
+  },
+  "/api/sales/6": {
+    "sale": {
+      "id": 6,
+      "customer": "Walk-in customer",
+      "payment": "Card",
+      "sold_at": "2026-12-02T12:25:00",
+      "units": "7",
+      "total": "770.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Vitamin C 500 mg",
+        "lot": "VTC-B01",
+        "quantity": 7,
+        "unit_price": "110.00"
+      }
+    ]
+  },
+  "/api/sales/5": {
+    "sale": {
+      "id": 5,
+      "customer": "Walk-in customer",
+      "payment": "Cash",
+      "sold_at": "2026-12-01T15:30:00",
+      "units": "6",
+      "total": "336.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Ibuprofen 400 mg",
+        "lot": "IBU-B01",
+        "quantity": 6,
+        "unit_price": "56.00"
+      }
+    ]
+  },
+  "/api/sales/4": {
+    "sale": {
+      "id": 4,
+      "customer": "Walk-in customer",
+      "payment": "UPI",
+      "sold_at": "2026-11-30T14:20:00",
+      "units": "8",
+      "total": "640.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Amoxicillin 500 mg",
+        "lot": "AMX-A01",
+        "quantity": 4,
+        "unit_price": "125.00"
+      },
+      {
+        "medicine_label": "Paracetamol 500 mg",
+        "lot": "PCM-A01",
+        "quantity": 4,
+        "unit_price": "35.00"
+      }
+    ]
+  },
+  "/api/sales/3": {
+    "sale": {
+      "id": 3,
+      "customer": "Walk-in customer",
+      "payment": "Card",
+      "sold_at": "2026-11-29T10:30:00",
+      "units": "3",
+      "total": "267.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Omeprazole 20 mg",
+        "lot": "OMP-C01",
+        "quantity": 3,
+        "unit_price": "89.00"
+      }
+    ]
+  },
+  "/api/sales/2": {
+    "sale": {
+      "id": 2,
+      "customer": "Walk-in customer",
+      "payment": "Cash",
+      "sold_at": "2026-11-28T12:15:00",
+      "units": "4",
+      "total": "440.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Vitamin C 500 mg",
+        "lot": "VTC-B01",
+        "quantity": 4,
+        "unit_price": "110.00"
+      }
+    ]
+  },
+  "/api/sales/1": {
+    "sale": {
+      "id": 1,
+      "customer": "Walk-in customer",
+      "payment": "UPI",
+      "sold_at": "2026-11-27T11:45:00",
+      "units": "6",
+      "total": "224.00"
+    },
+    "items": [
+      {
+        "medicine_label": "Cetirizine 10 mg",
+        "lot": "CTZ-B01",
+        "quantity": 2,
+        "unit_price": "42.00"
+      },
+      {
+        "medicine_label": "Paracetamol 500 mg",
+        "lot": "PCM-A01",
+        "quantity": 4,
+        "unit_price": "35.00"
+      }
+    ]
+  }
+}
